@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090c10">
+  <title>VOIDRIFT · Rift Arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <button class="brand" data-act="home" aria-label="Voidrift home">
+        <svg viewBox="0 0 44 40" width="40" aria-hidden="true">
+          <path fill="#a6ffe0" d="M1 4h11l10 20 8-16h11L22 39z"/>
+          <path fill="#5bd4ac" d="M16 2h21l-5 5H19z"/>
+        </svg>
+        VOIDRIFT
+      </button>
+      <nav>
+        <button data-act="home">Command center</button>
+        <button data-act="arcade">Arcade</button>
+        <button data-act="ranks">Leaderboard</button>
+        <button data-act="records">Records</button>
+      </nav>
+      <button class="profile" data-act="profile" aria-label="Edit player name"></button>
+      <button class="settings" data-act="settings" aria-label="Settings">⚙</button>
+    </div>
+  </header>
+  <main id="app"></main>
+  <footer>Created by Chaitanya and the Aquariser Gaming Committee</footer>
+  <dialog id="modal">
+    <div id="dialogContent"></div>
+    <button id="closeDialog" class="secondary">Close</button>
+  </dialog>
+  <noscript>VOIDRIFT requires JavaScript to run.</noscript>
+</body>
+</html>
