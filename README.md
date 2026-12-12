@@ -145,8 +145,7 @@ Open [http://localhost:4173](http://localhost:4173).
 
 **Think Different. Play Beyond. Enter the Rift.**
 
-Created by **Chaitanya**  
-and the **Aquariser Gaming Committee**
+By **Aquarise Gamers**
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
