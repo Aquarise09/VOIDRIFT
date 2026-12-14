@@ -1,6 +1,6 @@
 # <div align="center">VOIDRIFT</div>
 
-<a href="https://voidrift-arcade.mistyblossom128.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+<a href="https://voidrift-io.vercel.app/" target="_blank" rel="noopener noreferrer">
   <img src="assets/voidrift-banner.png" alt="VOIDRIFT — Rift Arcade" width="100%">
 </a>
 
@@ -10,11 +10,11 @@
 
 <br>
 
-<a href="https://voidrift-arcade.mistyblossom128.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+<a href="https://voidrift-io.vercel.app/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/PLAY_NOW-99F7D2?style=for-the-badge&logo=gamepad&logoColor=09110F&labelColor=11151C" alt="Play VOIDRIFT now">
 </a>
 
-<p><a href="https://voidrift-arcade.mistyblossom128.chatgpt.site/">Play VOIDRIFT in your browser</a></p>
+<p><a href="https://voidrift-io.vercel.app/">Play VOIDRIFT in your browser</a></p>
 
 ![Browser Game](https://img.shields.io/badge/BROWSER_GAME-0D1B18?style=flat-square&logo=googlechrome&logoColor=99F7D2)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
